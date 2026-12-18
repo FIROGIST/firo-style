@@ -1,0 +1,1122 @@
+/* ============================================
+   FIRO Style - Pages Stylesheet
+   ستايلات: السلة / المتجر / المنتج / عننا / تواصل / Toast / 404
+   ============================================ */
+
+/* ============================================
+   1) PAGE HEADER (مشترك بين الصفحات)
+   ============================================ */
+.page-header {
+    background: linear-gradient(135deg, var(--beige) 0%, var(--brown-light) 100%);
+    padding: 50px 0;
+    text-align: center;
+}
+
+.page-header h1 {
+    font-size: 2.2rem;
+    color: var(--brown-dark);
+    margin-bottom: 8px;
+    font-weight: 800;
+}
+
+.page-header p {
+    color: var(--text-dark);
+    font-size: 1.05rem;
+}
+
+/* ============================================
+   2) TOAST NOTIFICATIONS
+   ============================================ */
+.toast {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background: var(--brown-dark);
+    color: var(--white);
+    padding: 14px 28px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    box-shadow: var(--shadow-lg);
+    opacity: 0;
+    transition: all 0.4s ease;
+    z-index: 9999;
+    max-width: 90%;
+    text-align: center;
+}
+
+.toast.show {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+}
+
+.toast-success { background: #4a7c59; }
+.toast-error   { background: #b34141; }
+.toast-info    { background: var(--brown-dark); }
+
+/* ============================================
+   3) HEADER SCROLLED (تأثير عند التمرير)
+   ============================================ */
+.header.scrolled {
+    box-shadow: var(--shadow-md);
+    background: var(--white);
+}
+
+/* ============================================
+   4) PRODUCT CARD EXTRAS (بادج + سعر قديم)
+   ============================================ */
+.product-card-link {
+    display: block;
+}
+
+.product-card-img-wrap {
+    position: relative;
+    overflow: hidden;
+}
+
+.product-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: var(--brown);
+    color: var(--white);
+    padding: 5px 14px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.product-badge.badge-out {
+    background: #999;
+}
+
+.product-price-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+.product-old-price {
+    text-decoration: line-through;
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+.btn-disabled {
+    background: #d5cbbd;
+    color: #8a7e70;
+    cursor: not-allowed;
+}
+
+.btn-disabled:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.empty-message {
+    text-align: center;
+    color: var(--text-light);
+    padding: 40px 20px;
+    font-size: 1.05rem;
+}
+
+/* ============================================
+   5) CART PAGE
+   ============================================ */
+.cart-section {
+    padding: 50px 0 70px;
+}
+
+.cart-empty {
+    text-align: center;
+    padding: 60px 20px;
+    background: var(--cream);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.cart-empty-icon {
+    font-size: 4rem;
+    margin-bottom: 16px;
+}
+
+.cart-empty h2 {
+    color: var(--brown-dark);
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+}
+
+.cart-empty p {
+    color: var(--text-light);
+    margin-bottom: 28px;
+}
+
+.cart-layout {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 30px;
+    align-items: start;
+}
+
+.cart-items {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.cart-item {
+    display: grid;
+    grid-template-columns: 90px 1fr auto auto auto;
+    gap: 16px;
+    align-items: center;
+    background: var(--cream);
+    padding: 16px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+}
+
+.cart-item:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.cart-item-img {
+    width: 90px;
+    height: 90px;
+    border-radius: var(--radius);
+    background-size: cover;
+    background-position: center;
+    background-color: var(--beige);
+}
+
+.cart-item-info h3 {
+    font-size: 1rem;
+    color: var(--brown-dark);
+    margin-bottom: 4px;
+}
+
+.cart-item-price {
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+.cart-item-qty {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--white);
+    border-radius: 50px;
+    padding: 4px;
+    box-shadow: var(--shadow-sm);
+}
+
+.cart-item-qty button {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--beige);
+    color: var(--brown-dark);
+    font-size: 1.2rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+}
+
+.cart-item-qty button:hover {
+    background: var(--brown);
+    color: var(--white);
+}
+
+.cart-item-qty span {
+    min-width: 24px;
+    text-align: center;
+    font-weight: 700;
+    color: var(--brown-dark);
+}
+
+.cart-item-total {
+    font-weight: 700;
+    color: var(--brown);
+    font-size: 1.05rem;
+    min-width: 80px;
+    text-align: center;
+}
+
+.cart-item-remove {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: transparent;
+    color: #b34141;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+}
+
+.cart-item-remove:hover {
+    background: #fbeaea;
+}
+
+.cart-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 24px;
+    flex-wrap: wrap;
+}
+
+.btn-clear {
+    background: transparent;
+    color: #b34141;
+    border: 2px solid #b34141;
+}
+
+.btn-clear:hover {
+    background: #b34141;
+    color: var(--white);
+}
+
+/* ملخص الطلب */
+.cart-summary {
+    background: var(--cream);
+    padding: 28px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    position: sticky;
+    top: 100px;
+}
+
+.cart-summary h2 {
+    font-size: 1.3rem;
+    color: var(--brown-dark);
+    margin-bottom: 20px;
+    padding-bottom: 14px;
+    border-bottom: 2px solid var(--beige);
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+    color: var(--text-dark);
+}
+
+.summary-shipping span:last-child {
+    color: var(--text-light);
+    font-size: 0.88rem;
+}
+
+.summary-divider {
+    height: 1px;
+    background: var(--beige);
+    margin: 16px 0;
+}
+
+.summary-total {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--brown-dark);
+    margin-bottom: 22px;
+}
+
+.summary-total span:last-child {
+    color: var(--brown);
+    font-size: 1.3rem;
+}
+
+.btn-block {
+    width: 100%;
+}
+
+.summary-note {
+    font-size: 0.82rem;
+    color: var(--text-light);
+    margin-top: 14px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* ============================================
+   6) SHOP PAGE
+   ============================================ */
+.shop-section {
+    padding: 50px 0 70px;
+}
+
+.shop-toolbar {
+    display: flex;
+    gap: 16px;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.shop-search {
+    flex: 1;
+    min-width: 240px;
+    position: relative;
+}
+
+.shop-search input {
+    width: 100%;
+    padding: 14px 48px 14px 20px;
+    border: 2px solid var(--beige);
+    border-radius: 50px;
+    background: var(--cream);
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: var(--text-dark);
+    transition: var(--transition);
+}
+
+.shop-search input:focus {
+    outline: none;
+    border-color: var(--brown);
+    background: var(--white);
+}
+
+.shop-search svg {
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    color: var(--text-light);
+    pointer-events: none;
+}
+
+.shop-sort {
+    padding: 14px 20px;
+    border: 2px solid var(--beige);
+    border-radius: 50px;
+    background: var(--cream);
+    font-family: inherit;
+    font-size: 0.92rem;
+    color: var(--text-dark);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.shop-sort:focus {
+    outline: none;
+    border-color: var(--brown);
+}
+
+/* فلاتر الأقسام */
+.shop-filters {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+    justify-content: center;
+}
+
+.filter-btn {
+    padding: 10px 22px;
+    border-radius: 50px;
+    background: var(--cream);
+    color: var(--text-dark);
+    border: 2px solid var(--beige);
+    font-weight: 600;
+    font-size: 0.92rem;
+    transition: var(--transition);
+}
+
+.filter-btn:hover {
+    border-color: var(--brown);
+    color: var(--brown);
+}
+
+.filter-btn.active {
+    background: var(--brown);
+    color: var(--white);
+    border-color: var(--brown);
+}
+
+.shop-results-count {
+    text-align: center;
+    color: var(--text-light);
+    margin-bottom: 24px;
+    font-size: 0.95rem;
+}
+
+/* ============================================
+   7) PRODUCT DETAILS PAGE
+   ============================================ */
+.product-details {
+    padding: 50px 0 70px;
+}
+
+.breadcrumb {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 30px;
+    font-size: 0.9rem;
+    color: var(--text-light);
+    flex-wrap: wrap;
+}
+
+.breadcrumb a {
+    color: var(--brown);
+    font-weight: 600;
+}
+
+.breadcrumb a:hover {
+    color: var(--brown-dark);
+}
+
+.breadcrumb span {
+    color: var(--text-light);
+}
+
+.product-detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: start;
+}
+
+.product-detail-image {
+    background: var(--cream);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    aspect-ratio: 1;
+    background-size: cover;
+    background-position: center;
+    background-color: var(--beige);
+}
+
+.product-detail-info h1 {
+    font-size: 2rem;
+    color: var(--brown-dark);
+    margin-bottom: 12px;
+    line-height: 1.3;
+}
+
+.product-detail-category {
+    display: inline-block;
+    background: var(--beige);
+    color: var(--brown-dark);
+    padding: 5px 16px;
+    border-radius: 50px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.product-detail-price {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.product-detail-price .price-current {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--brown);
+}
+
+.product-detail-price .price-old {
+    font-size: 1.2rem;
+    text-decoration: line-through;
+    color: var(--text-light);
+}
+
+.product-detail-price .price-discount {
+    background: #fbeaea;
+    color: #b34141;
+    padding: 4px 12px;
+    border-radius: 50px;
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.product-detail-desc {
+    color: var(--text-dark);
+    line-height: 1.9;
+    margin-bottom: 26px;
+    font-size: 1rem;
+    white-space: pre-line;
+}
+
+.product-detail-stock {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 18px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+.stock-in {
+    background: #e5f1e8;
+    color: #2d6a3e;
+}
+
+.stock-out {
+    background: #fbeaea;
+    color: #b34141;
+}
+
+.stock-in::before,
+.stock-out::before {
+    content: "●";
+    font-size: 0.7rem;
+}
+
+.product-detail-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.product-detail-actions .btn {
+    flex: 1;
+    min-width: 160px;
+}
+
+/* زر الرجوع للمتجر في صفحة المنتج */
+.product-detail-info > .btn-outline {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 4px;
+}
+
+/* منتجات مشابهة */
+.related-products {
+    padding: 60px 0 20px;
+}
+
+.related-products .products-grid {
+    margin-top: 0;
+}
+
+/* رسالة "المنتج غير موجود" */
+.product-details .cart-empty {
+    margin-top: 20px;
+}
+
+/* ============================================
+   8) ABOUT PAGE
+   ============================================ */
+.about-section {
+    padding: 60px 0;
+}
+
+.about-intro {
+    max-width: 800px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.about-intro h2 {
+    font-size: 1.8rem;
+    color: var(--brown-dark);
+    margin-bottom: 18px;
+}
+
+.about-intro p {
+    font-size: 1.05rem;
+    color: var(--text-dark);
+    line-height: 1.9;
+    margin-bottom: 14px;
+}
+
+.about-values {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-bottom: 60px;
+}
+
+.value-card {
+    background: var(--cream);
+    padding: 32px 24px;
+    border-radius: var(--radius-lg);
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+}
+
+.value-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.value-icon {
+    font-size: 2.8rem;
+    margin-bottom: 16px;
+}
+
+.value-card h3 {
+    font-size: 1.15rem;
+    color: var(--brown-dark);
+    margin-bottom: 10px;
+}
+
+.value-card p {
+    font-size: 0.95rem;
+    color: var(--text-light);
+    line-height: 1.7;
+}
+
+.about-cta {
+    text-align: center;
+    background: var(--cream);
+    padding: 50px 30px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.about-cta h2 {
+    font-size: 1.6rem;
+    color: var(--brown-dark);
+    margin-bottom: 12px;
+}
+
+.about-cta p {
+    color: var(--text-light);
+    margin-bottom: 24px;
+}
+
+.about-cta .btn {
+    min-width: 200px;
+}
+
+/* ============================================
+   9) CONTACT PAGE
+   ============================================ */
+.contact-section {
+    padding: 60px 0;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.contact-info h2 {
+    font-size: 1.6rem;
+    color: var(--brown-dark);
+    margin-bottom: 16px;
+}
+
+.contact-info > p {
+    color: var(--text-light);
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.contact-methods {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.contact-method {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: var(--cream);
+    padding: 18px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+}
+
+.contact-method:hover {
+    transform: translateX(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.contact-method-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--beige);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--brown);
+    flex-shrink: 0;
+}
+
+.contact-method-icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+.contact-method-text h4 {
+    font-size: 0.95rem;
+    color: var(--brown-dark);
+    margin-bottom: 2px;
+}
+
+.contact-method-text p {
+    font-size: 0.9rem;
+    color: var(--text-light);
+}
+
+/* الفورم */
+.contact-form-wrap {
+    background: var(--cream);
+    padding: 32px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.contact-form-wrap h2 {
+    font-size: 1.4rem;
+    color: var(--brown-dark);
+    margin-bottom: 20px;
+}
+
+.contact-form .form-group {
+    margin-bottom: 18px;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--brown-dark);
+    font-size: 0.92rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px 18px;
+    border: 2px solid var(--beige);
+    border-radius: var(--radius);
+    background: var(--white);
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: var(--text-dark);
+    transition: var(--transition);
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 120px;
+    line-height: 1.7;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: var(--brown);
+    box-shadow: 0 0 0 4px rgba(139, 111, 71, 0.1);
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: var(--text-light);
+}
+
+.contact-form .btn {
+    width: 100%;
+    margin-top: 8px;
+    justify-content: center;
+}
+
+/* ============================================
+   10) FOCUS VISIBLE (Accessibility)
+   ============================================ */
+.filter-btn:focus-visible,
+.btn:focus-visible,
+.cart-item-qty button:focus-visible,
+.cart-item-remove:focus-visible,
+.shop-sort:focus-visible {
+    outline: 2px solid var(--brown);
+    outline-offset: 2px;
+}
+
+/* ============================================
+   11) 404 PAGE
+   ============================================ */
+.not-found-section {
+    padding: 80px 0 90px;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+}
+
+.not-found-content {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.not-found-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 8rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--brown);
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+    text-shadow: 4px 4px 0 var(--beige);
+}
+
+.not-found-icon {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    display: inline-block;
+    animation: notFoundFloat 3s ease-in-out infinite;
+}
+
+@keyframes notFoundFloat {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(-10px); }
+}
+
+.not-found-content h1 {
+    font-size: 2rem;
+    color: var(--brown-dark);
+    margin-bottom: 14px;
+    font-weight: 800;
+}
+
+.not-found-content p {
+    color: var(--text-light);
+    font-size: 1.05rem;
+    line-height: 1.8;
+    margin-bottom: 32px;
+}
+
+.not-found-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 32px;
+}
+
+.not-found-actions .btn {
+    min-width: 160px;
+}
+
+.not-found-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    font-size: 0.92rem;
+    color: var(--text-light);
+}
+
+.not-found-links a {
+    color: var(--brown);
+    font-weight: 600;
+    border-bottom: 2px solid transparent;
+    padding-bottom: 2px;
+}
+
+.not-found-links a:hover {
+    border-bottom-color: var(--brown);
+}
+
+/* ============================================
+   12) RESPONSIVE - الصفحات الإضافية
+   ============================================ */
+@media (max-width: 900px) {
+    .cart-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-summary {
+        position: static;
+    }
+
+    .product-detail-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-values {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .page-header {
+        padding: 36px 0;
+    }
+
+    .page-header h1 {
+        font-size: 1.6rem;
+    }
+
+    .page-header p {
+        font-size: 0.92rem;
+    }
+
+    /* السلة */
+    .cart-section {
+        padding: 30px 0 50px;
+    }
+
+    .cart-item {
+        grid-template-columns: 70px 1fr auto;
+        grid-template-areas:
+            "img info remove"
+            "img qty total";
+        gap: 10px 12px;
+        padding: 14px;
+    }
+
+    .cart-item-img {
+        grid-area: img;
+        width: 70px;
+        height: 70px;
+    }
+
+    .cart-item-info { grid-area: info; }
+    .cart-item-remove { grid-area: remove; }
+    .cart-item-qty { grid-area: qty; justify-self: start; }
+    .cart-item-total {
+        grid-area: total;
+        min-width: auto;
+        text-align: left;
+        font-size: 0.95rem;
+    }
+
+    .cart-item-info h3 {
+        font-size: 0.9rem;
+    }
+
+    .cart-actions {
+        flex-direction: column;
+    }
+
+    .cart-actions .btn {
+        width: 100%;
+    }
+
+    .cart-summary {
+        padding: 22px;
+    }
+
+    /* المتجر */
+    .shop-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .shop-search {
+        min-width: 100%;
+    }
+
+    .filter-btn {
+        padding: 8px 16px;
+        font-size: 0.85rem;
+    }
+
+    /* صفحة المنتج */
+    .product-details {
+        padding: 30px 0 50px;
+    }
+
+    .product-detail-info h1 {
+        font-size: 1.5rem;
+    }
+
+    .product-detail-price .price-current {
+        font-size: 1.6rem;
+    }
+
+    .product-detail-actions {
+        flex-direction: column;
+    }
+
+    .product-detail-actions .btn {
+        width: 100%;
+    }
+
+    /* عننا */
+    .about-section {
+        padding: 40px 0;
+    }
+
+    .about-intro h2 {
+        font-size: 1.4rem;
+    }
+
+    .about-intro p {
+        font-size: 0.95rem;
+    }
+
+    /* تواصل */
+    .contact-section {
+        padding: 40px 0;
+    }
+
+    .contact-form-wrap {
+        padding: 22px;
+    }
+
+    /* 404 */
+    .not-found-section {
+        padding: 50px 0 60px;
+    }
+
+    .not-found-number {
+        font-size: 5rem;
+    }
+
+    .not-found-icon {
+        font-size: 2.5rem;
+    }
+
+    .not-found-content h1 {
+        font-size: 1.5rem;
+    }
+
+    .not-found-content p {
+        font-size: 0.92rem;
+    }
+
+    .not-found-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .not-found-actions .btn {
+        width: 100%;
+    }
+
+    /* Toast */
+    .toast {
+        bottom: 16px;
+        padding: 12px 22px;
+        font-size: 0.85rem;
+    }
+}

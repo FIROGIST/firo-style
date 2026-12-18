@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الصفحة غير موجودة | FIRO Style</title>
+    <meta name="description" content="الصفحة اللي بتدور عليها مش موجودة - FIRO Style">
+    <meta name="robots" content="noindex, follow">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/pages.css">
+
+    <!-- Favicon (اختياري - ضيفه لو عندك) -->
+    <!-- <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg"> -->
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.jpg" alt="FIRO Style Logo">
+                <span class="logo-text">FIRO Style</span>
+            </a>
+
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                    <li><a href="shop.html" class="nav-link">المتجر</a></li>
+                    <li><a href="about.html" class="nav-link">عننا</a></li>
+                    <li><a href="contact.html" class="nav-link">تواصل معنا</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="cart.html" class="cart-icon" aria-label="السلة">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+                <button class="menu-toggle" id="menuToggle" aria-label="القائمة">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= 404 SECTION ================= -->
+    <section class="not-found-section">
+        <div class="container">
+            <div class="not-found-content">
+
+                <!-- الرقم 404 -->
+                <div class="not-found-number" aria-hidden="true">404</div>
+
+                <!-- الأيقونة -->
+                <div class="not-found-icon" aria-hidden="true">🧶</div>
+
+                <!-- العنوان -->
+                <h1>الصفحة مش موجودة</h1>
+
+                <!-- الوصف -->
+                <p>
+                    يبدو إن الرابط اللي بتدور عليه مش موجود أو اتشال.
+                    <br>
+                    متقلقش — تقدر ترجع للرئيسية أو تتفرج على منتجاتنا.
+                </p>
+
+                <!-- الأزرار -->
+                <div class="not-found-actions">
+                    <a href="index.html" class="btn btn-primary">
+                        🏠 الرئيسية
+                    </a>
+                    <a href="shop.html" class="btn btn-outline">
+                        🛍️ المتجر
+                    </a>
+                </div>
+
+                <!-- روابط سريعة -->
+                <div class="not-found-links">
+                    <span>أو جرّب:</span>
+                    <a href="about.html">عننا</a>
+                    <a href="contact.html">تواصل معنا</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <img src="assets/images/logo.jpg" alt="FIRO Style" class="footer-logo">
+                <p>مكرميات وشغل هاند ميد مصنوع بحب 🧶</p>
+            </div>
+            <div class="footer-col">
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="shop.html">المتجر</a></li>
+                    <li><a href="about.html">عننا</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>تواصل معنا</h4>
+                <ul>
+                    <li><a href="#" data-contact="whatsapp">واتساب</a></li>
+                    <li><a href="#" data-contact="facebook">فيسبوك</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 FIRO Style. كل الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- JS Files -->
+    <script src="js/config.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

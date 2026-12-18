@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المتجر | FIRO Style</title>
+    <meta name="description" content="تسوق كل منتجات FIRO Style - مكرميات، هاند ميد، وديكور. تشكيلة فريدة من الشغل اليدوي المصنوع بحب.">
+    <meta name="keywords" content="متجر, مكرميات, هاند ميد, كروشيه, ديكور, FIRO Style, شغل يدوي, تسوق أونلاين">
+    <meta name="author" content="FIRO Style">
+    <meta name="theme-color" content="#8B6F47">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://firogist.github.io/firostyle/shop.html">
+
+    <!-- Open Graph (فيسبوك + واتساب) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="المتجر | FIRO Style">
+    <meta property="og:description" content="تسوق كل منتجات FIRO Style - مكرميات، هاند ميد، وديكور. تشكيلة فريدة من الشغل اليدوي المصنوع بحب.">
+    <meta property="og:image" content="https://firogist.github.io/firostyle/assets/images/og-image.jpg">
+    <meta property="og:url" content="https://firogist.github.io/firostyle/shop.html">
+    <meta property="og:site_name" content="FIRO Style">
+    <meta property="og:locale" content="ar_EG">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="المتجر | FIRO Style">
+    <meta name="twitter:description" content="تسوق كل منتجات FIRO Style - مكرميات، هاند ميد، وديكور. تشكيلة فريدة من الشغل اليدوي المصنوع بحب.">
+    <meta name="twitter:image" content="https://firogist.github.io/firostyle/assets/images/og-image.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+    <link rel="apple-touch-icon" href="assets/images/logo.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.jpg" alt="FIRO Style Logo">
+                <span class="logo-text">FIRO Style</span>
+            </a>
+
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                    <li><a href="shop.html" class="nav-link active">المتجر</a></li>
+                    <li><a href="about.html" class="nav-link">عننا</a></li>
+                    <li><a href="contact.html" class="nav-link">تواصل معنا</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="cart.html" class="cart-icon" aria-label="السلة">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+                <button class="menu-toggle" id="menuToggle" aria-label="القائمة">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= PAGE HEADER ================= -->
+    <section class="page-header">
+        <div class="container">
+            <h1>المتجر</h1>
+            <p>كل منتجات FIRO Style في مكان واحد</p>
+        </div>
+    </section>
+
+    <!-- ================= SHOP ================= -->
+    <section class="shop-section">
+        <div class="container">
+
+            <!-- شريط الأدوات -->
+            <div class="shop-toolbar">
+                <div class="shop-search">
+                    <input type="text" id="shopSearch" class="search-input" placeholder="ابحث عن منتج...">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </div>
+
+                <select class="shop-sort" id="shopSort">
+                    <option value="default">الترتيب الافتراضي</option>
+                    <option value="price-asc">السعر: من الأقل للأعلى</option>
+                    <option value="price-desc">السعر: من الأعلى للأقل</option>
+                    <option value="name-asc">الاسم: أ → ي</option>
+                </select>
+            </div>
+
+            <!-- فلاتر الأقسام -->
+            <div class="shop-filters" id="shopFilters">
+                <button class="filter-btn active" data-category="all">كل المنتجات</button>
+                <button class="filter-btn" data-category="macrame">مكرميات</button>
+                <button class="filter-btn" data-category="handmade">هاند ميد</button>
+                <button class="filter-btn" data-category="decor">ديكور</button>
+            </div>
+
+            <!-- عدّاد النتائج -->
+            <p class="shop-results-count" id="shopResultsCount"></p>
+
+            <!-- شبكة المنتجات -->
+            <div class="products-grid" id="shopGrid"></div>
+
+            <!-- رسالة لا توجد نتائج -->
+            <div id="shopEmpty" style="display: none;">
+                <div class="cart-empty">
+                    <div class="cart-empty-icon">🔍</div>
+                    <h2>مفيش منتجات مطابقة</h2>
+                    <p>جرّب تغيّر كلمة البحث أو تختار قسم تاني</p>
+                    <button class="btn btn-outline" onclick="resetShopFilters()">عرض كل المنتجات</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <img src="assets/images/logo.jpg" alt="FIRO Style" class="footer-logo">
+                <p>مكرميات وشغل هاند ميد مصنوع بحب 🧶</p>
+            </div>
+            <div class="footer-col">
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="shop.html">المتجر</a></li>
+                    <li><a href="about.html">عننا</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>تواصل معنا</h4>
+                <ul>
+                    <li><a href="#" data-contact="whatsapp">واتساب</a></li>
+                    <li><a href="#" data-contact="facebook">فيسبوك</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 FIRO Style. كل الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- JS Files -->
+    <script src="js/config.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/shop.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
